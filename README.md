@@ -8,4 +8,4 @@ Expensy has no account, no ads and no tracking. As a normal iPhone user, I've en
 
 ## Support
 
-For questions or problems, contact Javier Piernagorda at [YOUR EMAIL ADDRESS].
+For questions or problems, contact Javier Piernagorda at expensyapp@outlook.es
