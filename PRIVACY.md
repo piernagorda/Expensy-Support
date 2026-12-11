@@ -38,4 +38,4 @@ If this policy changes, the new version will be posted at this address with an u
 
 ## Contact
 
-If you have questions, contact Javier Piernagorda at [YOUR EMAIL ADDRESS].
+If you have questions, contact Javier Piernagorda at expensyapp@outlook.com.
